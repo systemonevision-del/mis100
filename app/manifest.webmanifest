@@ -1,0 +1,32 @@
+{
+ "name": "Mis 100 presentaciones · by Dianapau",
+ "short_name": "Mis 100",
+ "description": "Tu lista de 100 presentaciones, clientes y socios.",
+ "lang": "es-MX",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#F8F2EB",
+ "theme_color": "#F3E6D9",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
